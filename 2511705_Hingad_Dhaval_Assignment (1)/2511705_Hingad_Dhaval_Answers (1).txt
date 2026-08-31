@@ -1,0 +1,218 @@
+## PART 1: GEOGRAPHIC AND CATEGORICAL ANALYSIS
+
+### QUESTION 1.1 ANSWER:
+
+Which country has the highest profit? [United States - $135,092]
+
+Which country has the lowest profit (most loss)? [Argentina - $14,876]
+
+How many countries show negative profit (losses)? [0]
+
+Business Insight:
+
+1.From the map, it is clear that some countries are contributing much more profit compared to others.
+
+2.All the countries shown are profitable, which indicates that the business is performing well globally without any loss-making regions.
+
+3.The company should focus on strengthening operations in high-profit countries while maintaining stable performance in the remaining regions.
+
+---
+
+### QUESTION 1.2 ANSWER:
+
+Top 3 sub-categories by sales:
+1.[Computers] : $[3,270,490]
+2.[Phones] : $[2,571,189]
+3.[Tables] : $[1,471,546]
+
+Among the top 10 selling sub-categories, which one has the lowest profit? [Binders]
+
+Observation:
+
+1.The chart shows that even though some sub-categories have very high sales, they do not always generate the highest profit.
+
+2.This means the company should not judge product performance only by sales and should also consider profitability while making business decisions.
+
+---
+
+### QUESTION 1.3 ANSWER:
+
+Which Region-Category combination has the highest profit? 
+[North America] - [Technology] : $[186,031]
+
+Which Region-Category combination has the lowest profit?
+[South America] - [Office Supplies] : $[3,058]
+
+Pattern Analysis:
+
+1.The Technology category performs well in most regions and generates the highest profit overall.
+
+2.On the other hand, Office Supplies shows lower profit in some regions compared to other categories.
+
+3.The company should improve its strategy for low-performing category–region combinations to increase overall profitability.
+
+---
+
+## PART 2: COMPARATIVE AND DISTRIBUTIONAL ANALYSIS
+
+### QUESTION 2.1 ANSWER:
+
+For the Technology category:
+
+- Highest sales shipping mode: [First Class] with $[1,672,443]
+- Lowest sales shipping mode: [Standard Class] with $[1,436,458]
+
+Which category has the most consistent sales across all shipping modes? [Office Supplies]
+
+Business Insight:
+
+1.The sales performance changes depending on the shipping mode, which means customers prefer different delivery options for different product categories.
+
+2.The company should focus on the most popular shipping modes for each category to improve customer satisfaction and sales.
+
+---
+
+### QUESTION 2.2 ANSWER:
+
+Which region has the highest total sales? [Europe] : $[2,734,220]
+
+In the highest-selling region, which segment contributes the most? [Home Office]
+
+Segment Analysis:
+
+1.The highest-selling region gets most of its sales from one major customer segment, showing a clear dependency on that group.
+
+2.The business should continue targeting this strong segment while also trying to grow the other segments to reduce dependency.
+
+---
+
+### QUESTION 2.3 ANSWER:
+
+Which sub-category has the highest average discount? [Binders] : [0.14135 %]
+
+Which high-sales sub-category (large box) has low discount? [Tables]
+
+Pricing Insight:
+
+1.Some sub-categories receive higher discounts but still do not generate high sales, which shows that discounts alone do not guarantee better performance.
+
+2.At the same time, there are sub-categories with strong sales even at lower discount levels.
+
+3.The company should use discounts carefully and focus more on product value and demand instead of heavy discounting.
+
+---
+
+## PART 3: TIME SERIES AND RELATIONSHIP ANALYSIS
+
+### QUESTION 3.1 ANSWER:
+
+Highest profit month:[December/2022] : $[115,586]
+
+Lowest profit month:[July/2022] : $[70,500]
+
+Is the overall trend increasing or decreasing? [Increasing]
+
+Trend Analysis:
+
+1.The trend line shows how the company’s profit has changed over time and gives an overall picture of business performance.
+
+2.Some ups and downs can be seen in different months, which may be due to seasonal demand or market conditions.
+
+3.Management should use this trend to plan future strategies and prepare better for low-performing months.
+
+---
+
+### QUESTION 3.2 ANSWER:
+
+Which category shows the strongest growth over time? [Technology]
+ 
+Which category has the most volatile (up and down) sales pattern?[Technology]
+
+Category Performance:
+
+1.The Technology category shows the strongest growth over time, indicating increasing demand and strong market potential.
+
+2.However, it also shows high fluctuations in sales, so the company should invest carefully while managing risks related to volatility.
+
+---
+
+### QUESTION 3.3 ANSWER:
+
+Is the relationship between Sales and Profit positive or negative? [Positive]
+
+Which category shows the strongest correlation between sales and profit? [Office Supplies]
+
+Do you notice any outliers (transactions with high sales but low/negative profit)? [Yes]
+
+Relationship Analysis:
+
+1.The scatter plot shows a positive relationship between sales and profit, meaning higher sales usually lead to higher profit.
+
+2.Office Supplies shows the strongest correlation as its data points closely follow the trend line with less variation.
+
+3.Some high-sales transactions still result in low or negative profit, so the company should investigate discounts or cost issues causing these outliers.
+
+---
+
+## PART 4: DASHBOARD CREATION AND BUSINESS STORYTELLING
+
+### QUESTION 4.1 ANSWER:
+
+List the 4 visualizations you included in your dashboard:
+
+1.Profit Distribution Across Countries: A filled map visualization showing the profitability of specific countries, using color coding to distinguish between profit (green) and loss (red).
+
+2.Sales by Category Over Time: A multi-line chart tracking the sales performance of Furniture, Office Supplies, and Technology across four quarters.
+
+3.Total Sales By Region: A stacked bar chart displaying the total sales volume for each major region, broken down by product category.
+
+4.Top 10 Sub-Categories by Sales: A horizontal bar chart ranking the highest-grossing sub-categories, such as Phones and Chairs, to identify top revenue drivers.
+
+Which chart did you set as a filter? [Profit Distribution Across Countries]
+
+Dashboard Design:
+
+1.I arranged the charts with the geographic map and regional summary at the top to provide a high-level global context before drilling down into specific product performance and time trends at the bottom.
+
+2.The main story highlights that while global sales volume is strong, specific regions and product categories are suffering from negative profitability despite high revenue.
+
+---
+
+### QUESTION 4.2 ANSWER:
+
+Executive Summary:
+
+1.The company is generating substantial revenue globally, but profitability is inconsistent across different geographic regions and product categories.
+
+2.Geographically, North America and Europe are strong profit centers, whereas the map reveals significant red clusters of unprofitability in parts of Asia and South America.
+
+3.Product analysis shows that "Technology" is the most reliable category for profit, while "Furniture" generates high sales volume but often results in lower margins or losses.
+
+4.Time trend analysis indicates a consistent and sharp increase in sales during the fourth quarter, suggesting our business is highly seasonal and year-end driven.
+
+5.The relationship between sales and profit is disjointed, as high-volume top-selling items like Tables and Chairs do not always translate to the highest net profit due to likely discounting.
+
+Top 3 Business Recommendations:
+
+Recommendation 1:
+[First sentence: Review and restructure the pricing strategy for the Furniture category immediately.]
+
+[Second sentence:This action is necessary because the data shows high sales volumes for items like Tables but negative profitability, indicating that discounts are eroding margins. ]
+
+Recommendation 2:
+[First sentence : Increase inventory and marketing spend for Technology products leading into Q4.]
+
+[Second sentence : This action is driven by the historical trend analysis, which shows a reliable and significant spike in revenue for this high-margin category at the end of the year.]
+
+Recommendation 3:
+[First sentence : Conduct a localized profitability audit for the Asia Pacific and South American markets to determine if logistics costs are too high. ]
+
+[Second sentence : This action is required because the map visualization highlights red (unprofitable) clusters in these regions despite them contributing to global sales volume.]
+
+If you were presenting this dashboard to the CEO:
+
+1.The most critical insight is that volume does not equal value, as our Furniture division is effectively bleeding money despite strong sales numbers.
+
+2.The biggest opportunity for the company is to double down on Technology sales in Western markets where margins are highest and growth is steady.
+
+3.The biggest risk the company faces is the continued erosion of profit in emerging markets where operational costs or discounts appear to be outpacing revenue.
